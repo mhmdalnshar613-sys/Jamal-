@@ -1,7 +1,7 @@
-const shell = 'jamal-fast-shell-v2';
+const shell = 'jamal-fast-shell-v3';
 const media = 'jamal-fast-media-v1';
 const assets = [
-  './', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png',
+  'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png',
   '1-cover.jpg', '2-cover.jpg', '3-cover.jpg', '4-cover.jpg', '5-cover.jpg'
 ];
 
@@ -18,18 +18,22 @@ self.addEventListener('activate', event => {
   event.waitUntil(self.clients.claim());
 });
 
+function showAlbum(event) {
+  // Render the saved page while checking for updates, even on a stalled connection.
+  const cached = caches.match('index.html', {cacheName: shell}).catch(() => null);
+  const update = fetch('index.html', {cache: 'no-cache'});
+  event.waitUntil(update.then(async response => {
+    if (response.ok && response.headers.get('Content-Type')?.includes('text/html')) {
+      const copy = response.clone();
+      const cache = await caches.open(shell);
+      await cache.put('index.html', copy);
+    }
+  }).catch(() => {}));
+  event.respondWith(cached.then(page => page || update));
+}
+
 async function respond(request) {
   const audio = new URL(request.url).pathname.endsWith('.mp3');
-  if (request.mode === 'navigate' && !audio) {
-    try {
-      const page = await fetch(request, {cache: 'no-cache'});
-      if (page.ok) return page;
-      return (await caches.match('index.html', {cacheName: shell})) || page;
-    } catch {
-      return (await caches.match('index.html', {cacheName: shell})) || Response.error();
-    }
-  }
-
   const cached = await caches.match(request.url, {cacheName: audio ? media : shell});
   if (!cached) return fetch(request);
 
@@ -56,5 +60,10 @@ async function respond(request) {
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || !request.url.startsWith(self.registration.scope)) return;
+  const path = new URL(request.url).pathname;
+  const root = new URL(self.registration.scope).pathname;
+  if (request.mode === 'navigate' && (path === root || path === root + 'index.html')) {
+    return showAlbum(event);
+  }
   event.respondWith(respond(request).catch(() => fetch(request)));
 });
