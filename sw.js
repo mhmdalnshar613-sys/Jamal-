@@ -1,1 +1,60 @@
-const C='jamal-fast-shell-v1', M='jamal-fast-media-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.json','icon-192.png','icon-512.png'])).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('jamal-offline-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET'||new URL(q.url).origin!==location.origin)return;e.respondWith((async()=>{if(q.mode==='navigate'){try{return await fetch(q)}catch{return (await caches.open(C)).match('index.html')}}const audio=new URL(q.url).pathname.endsWith('.mp3');const c=await caches.open(audio?M:C);const r=await c.match(q.url);if(!r)return fetch(q);const h=q.headers.get('range');if(audio&&h){const b=await r.arrayBuffer(),m=/bytes=(\d+)-(\d*)/.exec(h);if(m){const s=+m[1],t=m[2]?Math.min(+m[2],b.byteLength-1):b.byteLength-1;if(s>t)return new Response(null,{status:416});return new Response(b.slice(s,t+1),{status:206,headers:{'Content-Type':'audio/mpeg','Content-Range':`bytes ${s}-${t}/${b.byteLength}`,'Content-Length':t-s+1,'Accept-Ranges':'bytes'}})}}return r})())});
+const shell = 'jamal-fast-shell-v2';
+const media = 'jamal-fast-media-v1';
+const assets = [
+  './', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png',
+  '1-cover.jpg', '2-cover.jpg', '3-cover.jpg', '4-cover.jpg', '5-cover.jpg'
+];
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(shell);
+    const requests = assets.map(path => new Request(path, {cache: 'reload'}));
+    await cache.addAll(requests);
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(self.clients.claim());
+});
+
+async function respond(request) {
+  const audio = new URL(request.url).pathname.endsWith('.mp3');
+  if (request.mode === 'navigate' && !audio) {
+    try {
+      const page = await fetch(request, {cache: 'no-cache'});
+      if (page.ok) return page;
+      return (await caches.match('index.html', {cacheName: shell})) || page;
+    } catch {
+      return (await caches.match('index.html', {cacheName: shell})) || Response.error();
+    }
+  }
+
+  const cached = await caches.match(request.url, {cacheName: audio ? media : shell});
+  if (!cached) return fetch(request);
+
+  // Mobile players request small byte ranges when starting or seeking.
+  const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.get('range'));
+  if (!audio || !range) return cached;
+  const data = await cached.blob();
+  const start = Number(range[1]);
+  const end = range[2] ? Math.min(Number(range[2]), data.size - 1) : data.size - 1;
+  if (start > end) {
+    return new Response(null, {status: 416, headers: {'Content-Range': 'bytes */' + data.size}});
+  }
+  return new Response(data.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': 'audio/mpeg',
+      'Content-Range': `bytes ${start}-${end}/${data.size}`,
+      'Content-Length': end - start + 1,
+      'Accept-Ranges': 'bytes'
+    }
+  });
+}
+
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || !request.url.startsWith(self.registration.scope)) return;
+  event.respondWith(respond(request).catch(() => fetch(request)));
+});
