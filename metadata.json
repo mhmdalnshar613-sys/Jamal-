@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "tracks": [
+    {
+      "index": 1,
+      "id": "c46de898-51ad-4577-b095-c0481cb115d1",
+      "title": "أنين صنعاء – نشيد يارا النشار",
+      "creator": "m774486255",
+      "duration": 227.6,
+      "created_at": "2026-12-17T11:41:59.379Z",
+      "tags": "Sad tender Arabic school anthem, youthful childlike synthetic girls and boys choir, gentle young solo girl, clear slow native Arabic diction, 65 BPM, soft piano and ney, subtle strings, simple memorable melody suitable for fourth grade morning assembly, hopeful ending, no loud percussion",
+      "url": "https://suno.com/song/c46de898-51ad-4577-b095-c0481cb115d1",
+      "folder": "01 - أنين صنعاء – نشيد يارا النشار",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "prepared",
+          "filename": "01 - أنين صنعاء – نشيد يارا النشار/audio.mp3",
+          "reason": ""
+        },
+        {
+          "kind": "image",
+          "status": "prepared",
+          "filename": "01 - أنين صنعاء – نشيد يارا النشار/cover.jpg",
+          "reason": ""
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "01 - أنين صنعاء – نشيد يارا النشار/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "95f2129a-c8e8-430c-8d31-bf8dc6cb1213",
+      "title": "أنين صنعاء – نشيد يارا النشار",
+      "creator": "m774486255",
+      "duration": 223.2,
+      "created_at": "2026-12-17T11:41:59.554Z",
+      "tags": "Sad tender Arabic school anthem, youthful childlike synthetic girls and boys choir, gentle young solo girl, clear slow native Arabic diction, 65 BPM, soft piano and ney, subtle strings, simple memorable melody suitable for fourth grade morning assembly, hopeful ending, no loud percussion",
+      "url": "https://suno.com/song/95f2129a-c8e8-430c-8d31-bf8dc6cb1213",
+      "folder": "02 - أنين صنعاء – نشيد يارا النشار",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "prepared",
+          "filename": "02 - أنين صنعاء – نشيد يارا النشار/audio.mp3",
+          "reason": ""
+        },
+        {
+          "kind": "image",
+          "status": "prepared",
+          "filename": "02 - أنين صنعاء – نشيد يارا النشار/cover.jpg",
+          "reason": ""
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "02 - أنين صنعاء – نشيد يارا النشار/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d36251fb-8925-46c3-8159-210dbaa899e4",
+      "title": "أنين صنعاء – ريمكس يارا النشار",
+      "creator": "m774486255",
+      "duration": 243.2,
+      "created_at": "2026-12-17T12:24:08.537Z",
+      "tags": "Emotional modern school anthem remix, preserve original melodic identity, 94 BPM gentle electronic beat, warm piano, ney, cinematic strings, childlike synthetic solo girl and mixed children's choir, clear Arabic pronunciation, rhythmic call and response, uplifting crescendo but sad tender verses, school appropriate, vocals upfront",
+      "url": "https://suno.com/song/d36251fb-8925-46c3-8159-210dbaa899e4",
+      "folder": "03 - أنين صنعاء – ريمكس يارا النشار",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "network error"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "03 - أنين صنعاء – ريمكس يارا النشار/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "2df7ecdd-f80a-49e0-9337-5d159e8a2385",
+      "title": "أنين صنعاء – ريمكس يارا النشار",
+      "creator": "m774486255",
+      "duration": 237.96,
+      "created_at": "2026-12-17T12:24:08.792Z",
+      "tags": "Emotional modern school anthem remix, preserve original melodic identity, 94 BPM gentle electronic beat, warm piano, ney, cinematic strings, childlike synthetic solo girl and mixed children's choir, clear Arabic pronunciation, rhythmic call and response, uplifting crescendo but sad tender verses, school appropriate, vocals upfront",
+      "url": "https://suno.com/song/2df7ecdd-f80a-49e0-9337-5d159e8a2385",
+      "folder": "04 - أنين صنعاء – ريمكس يارا النشار",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "network error"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "04 - أنين صنعاء – ريمكس يارا النشار/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "4e34c013-85e1-4103-b737-901fab0bcab4",
+      "title": "يارا النشار – يا طايع الوالدين",
+      "creator": "m774486255",
+      "duration": 209.6,
+      "created_at": "2026-12-17T12:28:42.460Z",
+      "tags": "Tender Arabic children's school song, sweet synthetic young girl solo and boys and girls choir, clear native Arabic pronunciation, gentle emotional piano oud and soft percussion, 82 BPM, memorable repeated chorus, warm hopeful family atmosphere",
+      "url": "https://suno.com/song/4e34c013-85e1-4103-b737-901fab0bcab4",
+      "folder": "05 - يارا النشار – يا طايع الوالدين",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "05 - يارا النشار – يا طايع الوالدين/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "93fa43d1-0a0e-40a4-b8a9-02931f3fd4aa",
+      "title": "يارا النشار – يا طايع الوالدين",
+      "creator": "m774486255",
+      "duration": 199.88,
+      "created_at": "2026-12-17T12:28:42.658Z",
+      "tags": "Tender Arabic children's school song, sweet synthetic young girl solo and boys and girls choir, clear native Arabic pronunciation, gentle emotional piano oud and soft percussion, 82 BPM, memorable repeated chorus, warm hopeful family atmosphere",
+      "url": "https://suno.com/song/93fa43d1-0a0e-40a4-b8a9-02931f3fd4aa",
+      "folder": "06 - يارا النشار – يا طايع الوالدين",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "06 - يارا النشار – يا طايع الوالدين/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "79df5adb-4c3b-47ce-b61c-a76d4bc3ccbc",
+      "title": "يارا النشار – إخواني وأخواتي نبض حياتي",
+      "creator": "m774486255",
+      "duration": 213.12,
+      "created_at": "2026-12-17T12:34:29.458Z",
+      "tags": "Beautiful warm Arabic children's family song, synthetic little girl lead, sweet boys and girls choir, native Arabic clear pronunciation especially Bashar Islam Hatem Amani Qamar, gentle oud piano strings and playful hand percussion, 86 BPM, emotional joyful melody, repeated names in chorus",
+      "url": "https://suno.com/song/79df5adb-4c3b-47ce-b61c-a76d4bc3ccbc",
+      "folder": "07 - يارا النشار – إخواني وأخواتي نبض حياتي",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "07 - يارا النشار – إخواني وأخواتي نبض حياتي/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "528a4385-0c05-4514-8029-2d5f314fd1c0",
+      "title": "يارا النشار – إخواني وأخواتي نبض حياتي",
+      "creator": "m774486255",
+      "duration": 194.36,
+      "created_at": "2026-12-17T12:34:29.721Z",
+      "tags": "Beautiful warm Arabic children's family song, synthetic little girl lead, sweet boys and girls choir, native Arabic clear pronunciation especially Bashar Islam Hatem Amani Qamar, gentle oud piano strings and playful hand percussion, 86 BPM, emotional joyful melody, repeated names in chorus",
+      "url": "https://suno.com/song/528a4385-0c05-4514-8029-2d5f314fd1c0",
+      "folder": "08 - يارا النشار – إخواني وأخواتي نبض حياتي",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "08 - يارا النشار – إخواني وأخواتي نبض حياتي/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "a84de8b5-559e-40d3-8813-d07b7282d25d",
+      "title": "يارا النشار – عماتي يا أغلى الحبايب",
+      "creator": "m774486255",
+      "duration": 196.4,
+      "created_at": "2026-12-17T12:40:22.637Z",
+      "tags": "Sweet joyful Arabic children's family song, synthetic young girl solo, beautiful mixed children choir, clear Yemeni Arabic diction, pronounce each aunt name slowly, warm oud piano handclaps and soft drums, 88 BPM, affectionate catchy chorus",
+      "url": "https://suno.com/song/a84de8b5-559e-40d3-8813-d07b7282d25d",
+      "folder": "09 - يارا النشار – عماتي يا أغلى الحبايب",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "09 - يارا النشار – عماتي يا أغلى الحبايب/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "37c1ac96-c77e-4b5e-ab65-1ad690313979",
+      "title": "يارا النشار – عماتي يا أغلى الحبايب",
+      "creator": "m774486255",
+      "duration": 209.24,
+      "created_at": "2026-12-17T12:40:22.799Z",
+      "tags": "Sweet joyful Arabic children's family song, synthetic young girl solo, beautiful mixed children choir, clear Yemeni Arabic diction, pronounce each aunt name slowly, warm oud piano handclaps and soft drums, 88 BPM, affectionate catchy chorus",
+      "url": "https://suno.com/song/37c1ac96-c77e-4b5e-ab65-1ad690313979",
+      "folder": "10 - يارا النشار – عماتي يا أغلى الحبايب",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "10 - يارا النشار – عماتي يا أغلى الحبايب/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "57be941b-5e1d-465d-b56d-eaffd53cc41d",
+      "title": "يارا النشار – أخوالي وخالاتي يا نبض حياتي",
+      "creator": "hmdalnshar613",
+      "duration": 228.8,
+      "created_at": "2026-12-17T12:52:43.168Z",
+      "tags": "Sweet Arabic children's family song, synthetic little girl solo and joyful boys and girls choir, clear Yemeni Arabic pronunciation, pronounce names slowly, warm oud piano strings and handclaps, 88 BPM, affectionate emotional melody",
+      "url": "https://suno.com/song/57be941b-5e1d-465d-b56d-eaffd53cc41d",
+      "folder": "11 - يارا النشار – أخوالي وخالاتي يا نبض حياتي",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "11 - يارا النشار – أخوالي وخالاتي يا نبض حياتي/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "6609a5dc-3ea4-48dd-8e1b-4f8851059734",
+      "title": "يارا النشار – أخوالي وخالاتي يا نبض حياتي",
+      "creator": "hmdalnshar613",
+      "duration": 231.6,
+      "created_at": "2026-12-17T12:52:43.388Z",
+      "tags": "Sweet Arabic children's family song, synthetic little girl solo and joyful boys and girls choir, clear Yemeni Arabic pronunciation, pronounce names slowly, warm oud piano strings and handclaps, 88 BPM, affectionate emotional melody",
+      "url": "https://suno.com/song/6609a5dc-3ea4-48dd-8e1b-4f8851059734",
+      "folder": "12 - يارا النشار – أخوالي وخالاتي يا نبض حياتي",
+      "metadata_status": "loaded",
+      "metadata_error": "",
+      "assets": [
+        {
+          "kind": "audio",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "image",
+          "status": "error",
+          "filename": "",
+          "reason": "Failed to fetch"
+        },
+        {
+          "kind": "lyrics",
+          "status": "prepared",
+          "filename": "12 - يارا النشار – أخوالي وخالاتي يا نبض حياتي/lyrics.txt",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}
